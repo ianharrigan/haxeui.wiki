@@ -23,7 +23,7 @@ HaxeUI relies on OpenFL for drawing, therefore is is essential to first haven an
 And thats it! You now have a skeleton OpenFL project ready to use HaxeUI.
 
 **What Next:**
-* A trivial "Hello World"
+* [A Hello World Example](https://github.com/ianharrigan/haxeui/wiki/A-%22Hello-World%22-Example)
 
 **See Also:**
 * [Using haxelib](http://haxe.org/doc/haxelib/using_haxelib)
