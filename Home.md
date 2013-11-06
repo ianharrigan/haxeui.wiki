@@ -5,6 +5,7 @@ Welcome to the HaxeUI wiki!
 * [A Hello World Example](https://github.com/ianharrigan/haxeui/wiki/A-%22Hello-World%22-Example)
 * XML Based UIs
 * Styling
+* Controllers
 
 ### Layouts
 * Using Layouts
