@@ -89,4 +89,4 @@ class Main {
 * [XML Based UIs](https://github.com/ianharrigan/haxeui/wiki/XML-Based-UIs)
 
 **See Also:**
-* [Styling]
+* [Styling](https://github.com/ianharrigan/haxeui/wiki/Styling)
