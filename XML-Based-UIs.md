@@ -3,7 +3,7 @@ Although [creating UI components in code](https://github.com/ianharrigan/haxeui/
 ### A simple example
 The following snippet is a new version of the ["Hello World"](https://github.com/ianharrigan/haxeui/wiki/A-%22Hello-World%22-Example#full-example) example used previously, however, this time we will create our user interface components (just a button in this case) via XML, then attach events and finally add it to the root. Later controllers can be used to further add re-usability to this workflow.
 
-First lets start with the XML. Simply create a file called "hello-world.xml" and add components into that file in so they match the contents below
+First lets start with the XML. Simply create a file called "hello-world.xml" and add components into that file so they match the contents below
 
 > hello-world.xml
 ```xml
