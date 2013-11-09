@@ -51,7 +51,7 @@ So to create a fullscreen root simply use the following:
 ```haxe
 Toolkit.openFullscreen(function(root:Root) {
     // add to root here
-}
+});
 ```
 
 Once the callback is invoked the HaxeUI applications root is ready to have UI components added to it. There are various ways to add components to a root (covered in later sections), but we will use the the simplest method which is just to add them in code. 
