@@ -79,6 +79,27 @@ This snippet, though still basic in application terms shows a slightly better ex
 </ui:scrollview>
 ```
 
+And the code to load the UI is simply
+
+```xml
+import haxe.ui.toolkit.core.interfaces.IDisplayObject;
+import haxe.ui.toolkit.core.Macros;
+import haxe.ui.toolkit.core.Root;
+import haxe.ui.toolkit.core.Toolkit;
+
+class Main {
+    public static function main() {
+        Macros.addStyleSheet("styles/gradient/gradient.css");
+        Toolkit.init();
+
+        Toolkit.openFullscreen(function(root:Root) {
+            var view:IDisplayObject = Toolkit.processXmlResource("assets/scroll-view.xml");
+            root.addChild(view);
+        });
+    }
+}
+```
+
 <img src="https://raw.github.com/ianharrigan/haxeui/master/docs/wiki/images/xml_uis/example.jpg" />
 
 **What Next:**
