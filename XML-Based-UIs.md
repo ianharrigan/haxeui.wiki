@@ -19,7 +19,7 @@ The next step is simply to load that definition and let the toolkit process it, 
 Toolkit.processXmlResource("assets/hello-world.xml");
 ```
 
-The return value of this function could be a few different things (including null) depending on what is encountered in the xml. For now we will assume that it will be UI components (and therefore classes that implement the **IDisplay** interface). 
+The return value of this function could be a few different things (including null) depending on what is encountered in the xml. For now we will assume that it will be UI components (and therefore classes that implement the **IDisplayObject** interface). 
 
 Once the return value has been obtained then it is simply a matter of attaching events to the returned button and finally adding it to the root. This is done much the same as if you were writing it all in code manually, the full example can been seen below. Of course this is an extremely basic example, for something with a little more meat jump to [a less trivial example](https://github.com/ianharrigan/haxeui/wiki/XML-Based-UIs#a-less-trivial-example).
 
