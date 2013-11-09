@@ -30,7 +30,7 @@ This would simply create a non-fullscreen root with a size of 370 x 270. There a
 * **percentHeight** - The percentage of the parent height to use
 
 ### Creating multiple roots
-To create multiple roots simply repeat the same procedure above with different position parameters - as if the roots are in the same position they will simply draw over each other and will not be seen - this is the same with normal fullscreen roots, you can create multiple fullscreen roots also, however, since they take up all of the screen only the last ever root will be effectively visible. In fact creating a fullscreen root would be similar to creating a popup root with the following properties:
+To create multiple roots simply repeat the same procedure above with different position parameters - as, if the roots are in the same position, they will simply draw over each other and will not be seen - this is the same with normal fullscreen roots, you can create multiple fullscreen roots also, however, since they take up all of the screen only the last ever root will be effectively visible. In fact creating a fullscreen root would be similar to creating a popup root with the following properties:
 
 ```haxe
 {
