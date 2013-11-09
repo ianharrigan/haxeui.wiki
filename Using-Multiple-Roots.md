@@ -86,7 +86,7 @@ class Main {
 <img src="https://raw.github.com/ianharrigan/haxeui/master/docs/wiki/images/multiple_roots/example.jpg" />
 
 **What Next:**
-* [XML Based UIs]
+* [XML Based UIs](https://github.com/ianharrigan/haxeui/wiki/XML-Based-UIs)
 
 **See Also:**
 * [Styling]
