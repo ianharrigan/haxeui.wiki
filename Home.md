@@ -6,8 +6,8 @@ Welcome to the HaxeUI wiki!
 * [Using Multiple Roots](https://github.com/ianharrigan/haxeui/wiki/Using-Multiple-Roots)
 * XML Based UIs
 * Styling
-* Dynamic Values
 * Using Controllers
+* Dynamic Values
 
 ### Layouts
 * Using Layouts
