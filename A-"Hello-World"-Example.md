@@ -39,7 +39,7 @@ Toolkit.init();
 This takes care of registering the various classes used by HaxeUI.
 
 ### Create a root
-The root is the main component that a HaxeUI application uses to draw its UI components to, in most applications there will be a single, fullscreen root. However, HaxeUI is not limited to this. You can have multiple, non fullscreen roots if desired. This is ideal for using HaxeUI for interface components as an overlay to another application (eg: a level editor)- see [Using Multiple Roots](https://github.com/ianharrigan/haxeui/wiki/Using-Multiple-Roots) for more information. Since root creation is asynchronous in nature you must supply a callback that will get invoked once the root has been initialized and setup correctly. The signature of this callback is simply:
+The root is the main component that a HaxeUI application uses to draw its UI components to, in most applications there will be a single, fullscreen root. However, HaxeUI is not limited to this. You can have multiple, non fullscreen roots if desired. This is ideal for using HaxeUI for interface components as an overlay to another application (eg: a level editor) - see [Using Multiple Roots](https://github.com/ianharrigan/haxeui/wiki/Using-Multiple-Roots) for more information. Since root creation is asynchronous in nature you must supply a callback that will get invoked once the root has been initialized and setup correctly. The signature of this callback is simply:
 
 ```haxe
 function (root:Root) {
@@ -100,4 +100,4 @@ class Main {
 }
 ```
 
-<img src="https://github.com/ianharrigan/haxeui/blob/master/docs/wiki/images/hello_world/example.jpg" />
+<img src="https://raw.github.com/ianharrigan/haxeui/master/docs/wiki/images/hello_world/example.jpg" />
