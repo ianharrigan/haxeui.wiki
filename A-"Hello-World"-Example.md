@@ -1,6 +1,6 @@
 Once you have [installed and included](https://github.com/ianharrigan/haxeui/wiki/Getting-Started) HaxeUI the next step is to show something!
 
-For the sake of simplicity the following example will simply create a single button in code and position it on the screen. The steps that most applications will take are:
+For the sake of simplicity the following example will create a single button in code and position it on the screen. The steps that most applications will take are:
 
 * Clean up the Main class (optional)
 * Add styles (optional)
