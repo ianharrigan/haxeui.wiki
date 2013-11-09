@@ -104,6 +104,7 @@ class Main {
 
 **What Next:**
 * [Styling]
+* [Dynamic Values]
 
 **See Also:**
 * [Using Controllers]
