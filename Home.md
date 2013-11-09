@@ -7,7 +7,7 @@ Welcome to the HaxeUI wiki!
 * XML Based UIs
 * Styling
 * Dynamic Values
-* Controllers
+* Using Controllers
 
 ### Layouts
 * Using Layouts
