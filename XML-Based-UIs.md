@@ -5,7 +5,7 @@ The following snippet is a new version of the ["Hello World"](https://github.com
 
 First lets start with the XML. Simply create a file called "hello-world.xml" and add components into that file in so they match the contents below
 
-> hello-world.xml
+***hello-world.xml***
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <ui:button text="Click Me!" x="100" y="100" />
@@ -53,7 +53,7 @@ class Main {
 ### A less trivial example
 This snippet, though still basic in application terms shows a slightly better example of how to use XML UIs. Simply it is a **ScrollView** that contains a **VBox**, that in turns contains enough **Button**s to make the view scroll.
 
-> scroll-view.xml
+***scroll-view.xml***
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <ui:scrollview x="100" y="100" width="200" height="300">
