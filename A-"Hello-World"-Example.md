@@ -21,7 +21,7 @@ class Main {
 Note that the main class doesnt need to extend from anything, a simple static entry point is enough to start using HaxeUI. This isnt a requirement, however. 
 
 ### Add styles (optional)
-HaxeUI comes with a few styles ready to use, these can be added before the toolkit is initialized width:
+HaxeUI comes with a few styles ready to use, these can be added before the toolkit is initialized with:
 
 ```haxe
 Macros.addStyleSheet("styles/gradient/gradient.css");
@@ -39,7 +39,7 @@ Toolkit.init();
 This takes care of registering the various classes used by HaxeUI.
 
 ### Create a root
-The root is the main component that a HaxeUI application uses to draw its UI components to, in most applications there will be a single, fullscreen root. However, HaxeUI is not limited to this. You can have multiple, non fullscreen roots if desired. This is ideal for using HaxeUI for interface components as an overlay to another application (eg: a level editor), this is covered in further detail below. Since root creation is asynchronous in nature you must supply a callback that will get called once the root has been initialize and setup correct. The signature of this callback is simply:
+The root is the main component that a HaxeUI application uses to draw its UI components to, in most applications there will be a single, fullscreen root. However, HaxeUI is not limited to this. You can have multiple, non fullscreen roots if desired. This is ideal for using HaxeUI for interface components as an overlay to another application (eg: a level editor)- see [Using Multiple Roots](https://github.com/ianharrigan/haxeui/wiki/Using-Multiple-Roots) for more information. Since root creation is asynchronous in nature you must supply a callback that will get invoked once the root has been initialized and setup correctly. The signature of this callback is simply:
 
 ```haxe
 function (root:Root) {
@@ -54,7 +54,7 @@ Toolkit.openFullscreen(function(root:Root) {
 }
 ```
 
-Once the callback is called the HaxeUI applications root is ready to have UI components added to it. There are various ways to add components to a root, but we will use the the simplest method which is simply to add them in code. 
+Once the callback is invoked the HaxeUI applications root is ready to have UI components added to it. There are various ways to add components to a root (covered in later sections), but we will use the the simplest method which is just to add them in code. 
 
 ### Add UI components
 The most straight forward method to add UI components to a HaxeUI root is by simply creating them in code and adding them via "addChild". This next snippet creates a button, assigns a label and an event handler, positions the component absolutely and adds it to the root:
@@ -99,3 +99,5 @@ class Main {
     }
 }
 ```
+
+<img src="https://github.com/ianharrigan/haxeui/blob/master/docs/wiki/images/hello_world/example.jpg" />
