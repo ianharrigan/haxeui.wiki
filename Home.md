@@ -8,6 +8,7 @@ Welcome to the HaxeUI wiki!
 * Styling
 * Using Controllers
 * Dynamic Values
+* Using Resources
 
 ### Layouts
 * Using Layouts
