@@ -13,7 +13,7 @@ First lets start with the XML. Simply create a file called "hello-world.xml" and
 
 As could be inferred this is simply the definition for a single button placed at the position 100:100 with a text label of "Click Me!".
 
-The next step is simply to load that definition and let the toolkit process it, this is simply done using the toolkits **processXmlResource** function, similar to:
+The next step is simply to load that definition and let the toolkit process it, this is done using the toolkits **processXmlResource** function, similar to:
 
 ```haxe
 Toolkit.processXmlResource("assets/hello-world.xml");
