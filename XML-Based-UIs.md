@@ -103,7 +103,7 @@ class Main {
 <img src="https://raw.github.com/ianharrigan/haxeui/master/docs/wiki/images/xml_uis/example.jpg" />
 
 **What Next:**
-* [Styling]
+* [Styling](https://github.com/ianharrigan/haxeui/wiki/Styling)
 * [Dynamic Values]
 
 **See Also:**
