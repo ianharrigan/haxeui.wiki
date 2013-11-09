@@ -95,7 +95,7 @@ class Main {
                 e.component.text = "You clicked me!";
             });
             root.addChild(button);
-       }
+       });
     }
 }
 ```
