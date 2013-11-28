@@ -14,7 +14,7 @@ haxelib update haxeui
 
 ### Include in OpenFL project
 
-HaxeUI relies on OpenFL for drawing, therefore is is essential to first haven an OpenFL project. Inside the OpenFL projects "application.xml" add the following:
+HaxeUI relies on OpenFL for drawing, therefore is is essential to first have an OpenFL project. Inside the OpenFL projects' "application.xml" add the following:
 
 ```xml
 <haxelib name="haxeui" />
