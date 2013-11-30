@@ -98,7 +98,7 @@ class Main {
 <img src="https://raw.github.com/ianharrigan/haxeui/master/docs/wiki/images/styling/example_02.jpg" />
 
 ### Styling by component location
-Another useful feature of the style system is being able to styles based on where a component is inside the component hierarchy, for example rules like this are completely valid:
+Another useful feature of the style system is being able to apply styles based on where a component is inside the component hierarchy, for example rules like this are completely valid:
 
 ```css 
 HBox #myButton
@@ -196,7 +196,7 @@ StyleManager.instance.addStyles(StyleParser.fromString(ResourceManager.instance.
 As you can see loading styles in runtime takes a few more steps and it is recommended just to use the **Macro.addStyleSheet** approach. The runtime styles are mainly used if you are using styles inside xml (covered below)
 
 ### Using styles in xml interfaces
-As discussed previously, a much better way to create HaxeUI interfaces is using xml markup to define interface components. As well as including ui components, it is also possible to add style definitions in xml also. Consider the following example that will result in exactly the same output as full example used [here](https://github.com/ianharrigan/haxeui/wiki/_preview#using-the-stylemanager)
+As discussed previously, a much better way to create HaxeUI interfaces is using xml markup to define interface components. As well as including ui components, it is also possible to add style definitions in xml also. Consider the following example that will result in exactly the same output as full example used [here](https://github.com/ianharrigan/haxeui/wiki/Styling#using-the-stylemanager)
 
 > styled-ui.xml
 ```xml
