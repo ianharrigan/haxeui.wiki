@@ -114,7 +114,7 @@ Root -> VBox -> HBox -> VBox -> Button
 On the display tree then the rule set
 
 ```
-HBox Button
+Root HBox Button
 ```
 
 Would match it fine. A good example of how this works is found inside **gradient.css**. The snippet below (extracted from **gradient.css**) shows how the buttons (up,down,thumb) are styled differently in the vertical scrollbar from the standard gradient buttons and how each one has a different icon.
