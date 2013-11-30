@@ -108,7 +108,7 @@ Root HBox #myButton
 The rule set doesnt have to list all the components between nodes. The style system will match the next available component, so if you had
 
 ```
-Root -> VBox -> VBox -> HBox -> Button
+Root -> VBox -> HBox -> VBox -> Button
 ```
 
 On the display tree then the rule set
