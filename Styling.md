@@ -236,7 +236,7 @@ A full example of how to use styles from XML is listed below
 > styles.xml
 ```
 <?xml version="1.0" encoding="utf-8" ?>
-<ui:hbox x="10" y="10" style="padding: 10; spacing: 10; borderColor: #FF0000; borderSize: 2; cornerRadius: 5; backgroundColor: #AA0000">
+<ui:hbox x="10" y="10" style="padding: 10; spacing: 10; borderColor: #FF0000; borderSize: 2; cornerRadius: 5; backgroundColor: #FFAAAA">
 	<style:css>
 		Button.myStyle, .myStyle, #myButton, #myButton.myStyle {
 			width: 150;
