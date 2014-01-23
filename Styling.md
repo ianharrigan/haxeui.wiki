@@ -225,7 +225,6 @@ Quite often is needed that we simply want to tweak a current style and not go th
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <ui:button text="Inline Style" x="100" y="100" style="fontSize: 40" />
-
 ```
 
 <img src="https://raw.github.com/ianharrigan/haxeui/master/docs/wiki/images/styling/example_03.jpg" />
