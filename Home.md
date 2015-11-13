@@ -1,5 +1,3 @@
-# Welcome to the HaxeUI Wiki!
-
 HaxeUI is an [[open source|https://github.com/ianharrigan/haxeui]], [[multi-platform|Support]], application-centric user interface framework designed for [[Haxe|http://haxe.org]] & [[OpenFL|http://www.openfl.org/]].
 ### General
 * [[Getting Started]]
