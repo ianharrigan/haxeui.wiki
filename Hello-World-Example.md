@@ -1,5 +1,3 @@
-# Hello World Example
-
 Once you have [[installed and included|Getting Started]] HaxeUI the next step is to show something!
 
 For the sake of simplicity the following example will create a single button in code and position it on the screen. The steps that most applications will take are:
@@ -96,8 +94,7 @@ class Main {
 }
 ```
 
-[[File:HelloWorld Example.jpg]]
-
+![](https://raw.githubusercontent.com/ianharrigan/haxeui/master/wiki_images/HelloWorld_Example.jpg)
 
 ### What Next:
 * [[XML Based UIs]]
