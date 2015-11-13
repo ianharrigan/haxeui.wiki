@@ -1,5 +1,3 @@
-## Fetching Components
-
 The first thing to do before listening to events and assigning handlers is to get the desired component.
 Typically a lot of the widgets are created using xml, one way to access them is using `findChild()` or `findChildAs()`
 
